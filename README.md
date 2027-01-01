@@ -2,7 +2,7 @@
 
 Free streamer system for Raspberry Pi 5. It plays from the music apps you already use and sends the signal bit-perfect to your USB DAC.
 
-This repository holds the releases only: the system image and the source code of its open-source components.
+This repository holds the releases only: the system image with the source code of its open-source components, and the Android app of Narinagare Remote.
 
 - **Download:** [Releases](../../releases)
 - **Website and help:** https://narinagare.com
